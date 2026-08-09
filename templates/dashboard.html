@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<h3>Welcome!</h3>
+
+<p>
+    You are logged in as:
+    <strong>{{ email }}</strong>
+</p>
+
+<a href="{{ url_for('logout') }}">Logout</a>
+
+{% endblock %}
